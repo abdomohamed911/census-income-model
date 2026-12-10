@@ -53,6 +53,8 @@ Four columns are left out on purpose:
 
 ## Live demo
 
+<https://census-income-model.onrender.com>
+
 The page lets you describe one person and returns the model's probability. It is a model
 output on a 1994 sample, not advice about a real person.
 
