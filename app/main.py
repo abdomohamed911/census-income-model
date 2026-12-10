@@ -59,10 +59,10 @@ PAGE = """<!doctype html>
       <div class="row"><label for="age">Age</label><input id="age" name="age" type="number" min="17" max="90" value="{age}" required></div>
       <div class="row"><label for="hours_week">Hours per week</label><input id="hours_week" name="hours_week" type="number" min="1" max="99" value="{hours_week}" required></div>
     </div>
-    <div class="row"><label for="education">Education</label>{education}</div>
-    <div class="row"><label for="occupation">Occupation</label>{occupation}</div>
-    <div class="row"><label for="marital_status">Marital status</label>{marital_status}</div>
-    <div class="row"><label for="workclass">Workclass</label>{workclass}</div>
+    <div class="row"><label for="education">Education</label><select id="education" name="education">{education}</select></div>
+    <div class="row"><label for="occupation">Occupation</label><select id="occupation" name="occupation">{occupation}</select></div>
+    <div class="row"><label for="marital_status">Marital status</label><select id="marital_status" name="marital_status">{marital_status}</select></div>
+    <div class="row"><label for="workclass">Workclass</label><select id="workclass" name="workclass">{workclass}</select></div>
     <div class="grid">
       <div class="row"><label for="capital_gain">Capital gain</label><input id="capital_gain" name="capital_gain" type="number" min="0" max="99999" value="{capital_gain}" required></div>
       <div class="row"><label for="capital_loss">Capital loss</label><input id="capital_loss" name="capital_loss" type="number" min="0" max="99999" value="{capital_loss}" required></div>
