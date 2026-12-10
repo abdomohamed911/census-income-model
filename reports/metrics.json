@@ -1,0 +1,75 @@
+{
+  "model": "hist_gradient_boosting",
+  "trained_at": "2026-12-10T19:18:36+00:00",
+  "dataset": {
+    "name": "UCI Adult (census income)",
+    "train_rows": 32561,
+    "test_rows": 16281,
+    "positive_rate_train": 0.2408,
+    "positive_rate_test": 0.2362,
+    "features": [
+      "age",
+      "education_num",
+      "capital_gain",
+      "capital_loss",
+      "hours_week",
+      "has_capital_gain",
+      "workclass",
+      "education",
+      "marital_status",
+      "occupation",
+      "native_country",
+      "hours_band"
+    ],
+    "excluded_columns": [
+      "fnlwgt",
+      "sex",
+      "race",
+      "relationship"
+    ]
+  },
+  "cross_validation": {
+    "logistic_regression": {
+      "cv_roc_auc_mean": 0.9074,
+      "cv_roc_auc_std": 0.0035,
+      "folds": [
+        0.9007,
+        0.9091,
+        0.9077,
+        0.9082,
+        0.9112
+      ]
+    },
+    "hist_gradient_boosting": {
+      "cv_roc_auc_mean": 0.9262,
+      "cv_roc_auc_std": 0.0028,
+      "folds": [
+        0.9209,
+        0.9267,
+        0.9272,
+        0.9273,
+        0.929
+      ]
+    }
+  },
+  "test": {
+    "roc_auc": 0.9266,
+    "average_precision": 0.8246,
+    "accuracy": 0.8733,
+    "precision": 0.7767,
+    "recall": 0.6511,
+    "f1": 0.7083,
+    "brier": 0.0882,
+    "confusion_matrix": {
+      "tn": 11715,
+      "fp": 720,
+      "fn": 1342,
+      "tp": 2504
+    },
+    "threshold": 0.5
+  },
+  "versions": {
+    "scikit-learn": "1.7.2",
+    "numpy": "2.2.6"
+  }
+}
